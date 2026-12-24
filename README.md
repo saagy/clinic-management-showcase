@@ -63,16 +63,7 @@ Invoices, packages, refunds and discounts feed branch reports and doctor pay. Pa
 
 ## Architecture
 
-```mermaid
-flowchart LR
-    subgraph App["Flutter app"]
-        UI[Screens] --> State[Riverpod providers]
-        State --> Repo[Repositories]
-    end
-    Repo --> DB[("PostgreSQL<br/>access rules and transactions")]
-    Repo --> Edge[Edge Function]
-    Edge --> R2[("Private file storage<br/>Cloudflare R2")]
-```
+![Screens use Riverpod providers, which use repositories. Repositories call PostgreSQL directly, and an Edge Function for private files](docs/images/architecture.svg)
 
 Each feature is split into presentation, domain and data layers. Screens never talk to the database directly, and every repository call returns a typed `Result`, so failures have to be handled.
 

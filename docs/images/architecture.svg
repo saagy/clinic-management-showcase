@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 270" role="img" aria-label="Screens use Riverpod providers, which use repositories. Repositories call PostgreSQL, and an Edge Function for private file storage.">
+<style>
+text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;text-anchor:middle}
+.t{font-size:15px;font-weight:600;fill:#1f2937}.s{font-size:12px;fill:#57606a}.g{font-size:13px;font-weight:600;fill:#2B4D73;text-anchor:start}
+.b{fill:#fff;stroke:#2B4D73;stroke-width:1.5}.f{fill:#eef3f8;stroke:#c5d3e2}.a{fill:none;stroke:#57606a;stroke-width:1.5}.h{fill:#57606a}
+@media (prefers-color-scheme:dark){.t{fill:#e6edf3}.s{fill:#9da7b3}.g{fill:#a9c4e2}.b{fill:#161b22;stroke:#7ea3cc}.f{fill:#111820;stroke:#2f3d4d}.a{stroke:#9da7b3}.h{fill:#9da7b3}}
+</style>
+<defs><marker id="m" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path class="h" d="M0 0L8 4L0 8z"/></marker></defs>
+<rect class="f" x="10" y="10" width="500" height="250" rx="12"/><text class="g" x="30" y="38">Flutter app</text>
+<rect class="b" x="30" y="103" width="130" height="64" rx="8"/><text class="t" x="95.0" y="131">Screens</text><text class="s" x="95.0" y="151">desktop and phone</text><rect class="b" x="195" y="103" width="130" height="64" rx="8"/><text class="t" x="260.0" y="131">Providers</text><text class="s" x="260.0" y="151">Riverpod state</text><rect class="b" x="360" y="103" width="130" height="64" rx="8"/><text class="t" x="425.0" y="131">Repositories</text><text class="s" x="425.0" y="151">typed results</text>
+<path class="a" d="M160 135H193" marker-end="url(#m)"/><path class="a" d="M325 135H358" marker-end="url(#m)"/><path class="a" d="M490 125H525V72H548" marker-end="url(#m)"/><path class="a" d="M490 145H525V198H548" marker-end="url(#m)"/><path class="a" d="M690 198H718" marker-end="url(#m)"/>
+<rect class="b" x="550" y="40" width="340" height="64" rx="8"/><text class="t" x="720.0" y="68">PostgreSQL</text><text class="s" x="720.0" y="88">access rules, transactions, reports</text><rect class="b" x="550" y="166" width="140" height="64" rx="8"/><text class="t" x="620.0" y="194">Edge Function</text><text class="s" x="620.0" y="214">checks access</text><rect class="b" x="720" y="166" width="170" height="64" rx="8"/><text class="t" x="805.0" y="194">Private files</text><text class="s" x="805.0" y="214">Cloudflare R2</text>
+</svg>
